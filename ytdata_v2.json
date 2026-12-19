@@ -1,8 +1,17 @@
 {
-  "version": 261220,
+  "version": 261221,
   "fallbackVisitorData": "CgtjTS00dGRYTXhBOCif8OnOBjIoCgJQTBIiEh4SHAsMDg8QERITFBUWFxgZGhscHR4fICEiIyQlJicgSA%3D%3D",
+  "innertubeApiKey": "AIzaSyAO_FJ2SlqU8Q4STEHLGCilw_Y9_11qcW8",
+  "webClientVersion": "2.20260626.01.00",
+  "webUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
   "playerJsPageUrl": "https://www.youtube.com/tv",
   "playerJsRegex": "/s/player/[0-9a-fA-F]+/[\\w\\-\\./]+\\.js",
+  "playerJsUserAgent": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/5.0 TV Safari/537.36",
+  "poTokenRequestKey": "O43z0dpjhgX20SCx4KAo",
+  "poTokenApiKey": "AIzaSyDyT5W0Jh49F30Pqqtyfdf7pDLFKLJoAnw",
+  "poTokenAttestUrl": "https://www.youtube.com/api/jnn/v1/{method}?noauth=1",
+  "probeEnabled": true,
+  "sabrEnabledTrackTypes": null,
   "anonymousClients": [
     {
       "clientName": "VISIONOS",
@@ -17,7 +26,8 @@
         "deviceModel": "RealityDevice14,1",
         "osName": "visionOS",
         "osVersion": "1.0.2.21O209"
-      }
+      },
+      "headers": {}
     },
     {
       "clientName": "ANDROID_VR",
@@ -34,7 +44,8 @@
         "osName": "Android",
         "osVersion": "12L",
         "platform": "MOBILE"
-      }
+      },
+      "headers": {}
     },
     {
       "clientName": "IOS",
@@ -49,7 +60,8 @@
         "deviceModel": "iPhone16,2",
         "osName": "iOS",
         "osVersion": "18.0"
-      }
+      },
+      "headers": {}
     },
     {
       "clientName": "MWEB",
@@ -58,7 +70,9 @@
       "userAgent": "Mozilla/5.0 (iPad; CPU OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1,gzip(gfe)",
       "useVisitor": false,
       "includeKey": true,
-      "includePlaybackContext": true
+      "includePlaybackContext": true,
+      "clientFields": {},
+      "headers": {}
     },
     {
       "clientName": "ANDROID",
@@ -72,7 +86,8 @@
         "androidSdkVersion": 30,
         "osName": "Android",
         "osVersion": "11"
-      }
+      },
+      "headers": {}
     }
   ],
   "cookieClients": [
@@ -83,7 +98,9 @@
       "userAgent": "Mozilla/5.0 (iPad; CPU OS 16_7_10 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/16.6 Mobile/15E148 Safari/604.1,gzip(gfe)",
       "useVisitor": true,
       "includeKey": true,
-      "includePlaybackContext": true
+      "includePlaybackContext": true,
+      "clientFields": {},
+      "headers": {}
     },
     {
       "clientName": "WEB",
@@ -92,7 +109,9 @@
       "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
       "useVisitor": true,
       "includeKey": true,
-      "includePlaybackContext": true
+      "includePlaybackContext": true,
+      "clientFields": {},
+      "headers": {}
     },
     {
       "clientName": "TVHTML5",
@@ -108,7 +127,8 @@
         "deviceModel": "SmartTV",
         "osName": "Tizen",
         "osVersion": "5.0"
-      }
+      },
+      "headers": {}
     }
   ]
 }
