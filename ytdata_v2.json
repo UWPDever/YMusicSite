@@ -5,11 +5,20 @@
   "webClientVersion": "2.20260626.01.00",
   "webUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36",
   "playerJsPageUrl": "https://www.youtube.com/iframe_api",
+  "playerJsTemplate": "https://www.youtube.com/s/player/{id}/tv-player-ias.vflset/tv-player-ias.js",
   "playerJsRegex": "/s/player/[0-9a-fA-F]+/[\\w\\-\\./]+\\.js",
   "playerJsUserAgent": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/5.0 TV Safari/537.36",
   "poTokenRequestKey": "O43z0dpjhgX20SCx4KAo",
   "poTokenApiKey": "AIzaSyDyT5W0Jh49F30Pqqtyfdf7pDLFKLJoAnw",
   "poTokenAttestUrl": "https://www.youtube.com/api/jnn/v1/{method}?noauth=1",
+  "tvOAuthClientId": "861556708454-d6dlm3lh05idd8npek18k6be8ba3oc68.apps.googleusercontent.com",
+  "tvOAuthClientSecret": "SboVhoG9s0rNafixCSGGKXAT",
+  "tvOAuthScope": "http://gdata.youtube.com https://www.googleapis.com/auth/youtube",
+  "tvOAuthDeviceCodeUrl": "https://www.youtube.com/o/oauth2/device/code",
+  "tvOAuthTokenUrl": "https://www.youtube.com/o/oauth2/token",
+  "tvOAuthRefreshUrl": "https://oauth2.googleapis.com/token",
+  "tvHandoffUrl": "https://www.youtube.com/youtubei/v1/mdx/handoff",
+  "tvHandoffClientVersion": "7.20251217.19.00",
   "probeEnabled": true,
   "sabrEnabledTrackTypes": null,
   "anonymousClients": [
@@ -119,6 +128,42 @@
       "clientNumber": "7",
       "userAgent": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/5.0 TV Safari/537.36",
       "useVisitor": true,
+      "includeKey": true,
+      "includePlaybackContext": true,
+      "clientFields": {
+        "platform": "TV",
+        "deviceMake": "Samsung",
+        "deviceModel": "SmartTV",
+        "osName": "Tizen",
+        "osVersion": "5.0"
+      },
+      "headers": {}
+    }
+  ],
+  "tvOAuthClients": [
+    {
+      "clientName": "TVHTML5",
+      "clientVersion": "7.20250209.19.00",
+      "clientNumber": "7",
+      "userAgent": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/5.0 TV Safari/537.36",
+      "useVisitor": false,
+      "includeKey": true,
+      "includePlaybackContext": true,
+      "clientFields": {
+        "platform": "TV",
+        "deviceMake": "Samsung",
+        "deviceModel": "SmartTV",
+        "osName": "Tizen",
+        "osVersion": "5.0"
+      },
+      "headers": {}
+    },
+    {
+      "clientName": "TVHTML5",
+      "clientVersion": "5.20251105",
+      "clientNumber": "85",
+      "userAgent": "Mozilla/5.0 (SMART-TV; LINUX; Tizen 5.0) AppleWebKit/537.36 (KHTML, like Gecko) Version/5.0 TV Safari/537.36",
+      "useVisitor": false,
       "includeKey": true,
       "includePlaybackContext": true,
       "clientFields": {
